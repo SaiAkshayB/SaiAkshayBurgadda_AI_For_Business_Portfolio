@@ -15,5 +15,7 @@ Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 Link to the Project Notebooks:<br> 
-[Link to Project on Google](https:// put the public link from Google drive here )
+[Link to Project on Google]: https://drive.google.com/drive/folders/1q8uKu269vFNMf-JKhkgKu5eHu_rHspUA?usp=sharing
+
+
 https://github.com/SaiAkshayB/SaiAkshayBurgadda_AI_For_Business_Portfolio
